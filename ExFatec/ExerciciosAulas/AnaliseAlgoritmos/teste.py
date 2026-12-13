@@ -1,3 +1,6 @@
-# Data for plotting
-import numpy as np
+def soma(lista):
+    if lista == []:
+        return 0
+    return lista[0] + soma(lista[1:])
 
+print(soma([1,2,3]))
